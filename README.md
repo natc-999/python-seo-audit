@@ -18,5 +18,6 @@ python build_audit_doc.py --xlsx "Результаты проверок.xlsx" --
 ## Обратная связь
 Если хочешь получать обновления первым и забрать бесплатную коллекцию автоматизаций для SEO → подпишись:
 👉 [https://kovtunseo.com/]
+Ссылка на видео инструкцию: [https://www.youtube.com/watch?v=4VHx3lmBvfY]
 
 
